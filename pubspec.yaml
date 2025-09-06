@@ -1,0 +1,29 @@
+name: soil_health_app
+description: "A new Flutter project."
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.9.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+  firebase_core: ^2.15.1
+  cloud_firestore: ^4.9.2
+  firebase_auth: ^4.7.2
+  provider: ^6.0.5
+  flutter_blue_plus: ^1.5.0   # For Bluetooth
+  intl: ^0.17.0               # Compatible with charts_flutter
+  charts_flutter: ^0.12.0     # For graphs
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+
+flutter:
+  uses-material-design: true
+
+
